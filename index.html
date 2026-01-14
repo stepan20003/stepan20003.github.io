@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ✅ SEO -->
+  <title>Ստեփան Ստեփանյան — AI & IT Student | Stepan Stepanyan</title>
+  <meta name="description" content="Ստեփան Ստեփանյան (Stepan Stepanyan) — AI & IT ուսանող Հայաստանում, Երևան։ Հմտություններ, նախագծեր և կոնտակտներ։" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://stepan20003.github.io/" />
+
+  <!-- ✅ Open Graph -->
+  <meta property="og:title" content="Ստեփան Ստեփանյան — AI & IT Student" />
+  <meta property="og:description" content="Personal website of Stepan Stepanyan from Armenia. Skills, projects & contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stepan20003.github.io/" />
+
+  <!-- ✅ Optional: Twitter card -->
+  <meta name="twitter:card" content="summary" />
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#0f1832;
+      --text:#e8eeff;
+      --muted:#b8c3e6;
+      --accent:#6ea8ff;
+      --border: rgba(255,255,255,.10);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background:
+        radial-gradient(800px 500px at 20% 10%, rgba(110,168,255,.20), transparent 60%),
+        radial-gradient(700px 450px at 80% 20%, rgba(132,255,215,.12), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1000px; margin:0 auto; padding:28px 18px 60px}
+    header{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0 20px;
+      gap:12px;
+    }
+    .brand{font-weight:800; letter-spacing:.2px}
+    nav a{margin-left:14px; color:var(--muted)}
+    nav a:hover{color:var(--text)}
+    .lang{
+      display:flex; gap:8px; align-items:center;
+      border:1px solid var(--border);
+      padding:6px; border-radius:12px;
+      background: rgba(255,255,255,.04);
+    }
+    .lang button{
+      border:1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      padding:6px 10px;
+      border-radius:10px;
+      cursor:pointer;
+      font-weight:700;
+    }
+    .lang button.active{
+      background: rgba(255,255,255,.08);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .hero{
+      display:grid; gap:16px;
+      padding:28px;
+      border:1px solid var(--border);
+      border-radius:18px;
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      backdrop-filter: blur(6px);
+      box-shadow: 0 12px 40px rgba(0,0,0,.35);
+    }
+    .tag{display:inline-flex; gap:8px; align-items:center; color:var(--muted); font-size:14px}
+    h1{margin:0; font-size:40px; line-height:1.1}
+    .sub{color:var(--muted); max-width:70ch; margin:0}
+    .btns{display:flex; gap:12px; flex-wrap:wrap}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:10px 14px; border-radius:12px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.06);
+      color:var(--text);
+      font-weight:700;
+    }
+    .btn.primary{
+      background: linear-gradient(90deg, rgba(110,168,255,.95), rgba(110,168,255,.70));
+      border-color: transparent;
+      color:#071022;
+    }
+    .grid{display:grid; grid-template-columns: repeat(12, 1fr); gap:14px; margin-top:16px}
+    .card{
+      grid-column: span 6;
+      padding:18px;
+      border:1px solid var(--border);
+      border-radius:16px;
+      background: rgba(255,255,255,.04);
+    }
+    .card h2{margin:0 0 8px; font-size:18px}
+    .card p{margin:0; color:var(--muted)}
+    .list{margin:10px 0 0; padding:0 0 0 18px; color:var(--muted)}
+    .section{margin-top:28px}
+    .section h3{margin:0 0 12px; font-size:18px; color:var(--text)}
+    .projects{display:grid; grid-template-columns: repeat(12, 1fr); gap:14px}
+    .proj{
+      grid-column: span 4;
+      padding:16px;
+      border-radius:16px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+    }
+    .proj b{display:block; margin-bottom:6px}
+    .proj small{color:var(--muted)}
+    .contact .card{grid-column: span 12}
+    .muted{color:var(--muted)}
+    footer{margin-top:34px; color:var(--muted); font-size:14px}
+    .hide{display:none !important;}
+
+    @media (max-width: 860px){
+      .card{grid-column: span 12}
+      .proj{grid-column: span 12}
+      h1{font-size:34px}
+      nav{display:none}
+    }
+  </style>
+
+  <!-- ✅ Structured data (Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ստեփան Ստեփանյան",
+    "alternateName": "Stepan Stepanyan",
+    "jobTitle": "AI & IT Student",
+    "homeLocation": { "@type": "Place", "name": "Yerevan, Armenia" },
+    "email": "stepanyanstepan00@gmail.com",
+    "url": "https://stepan20003.github.io/",
+    "sameAs": [
+      "https://github.com/stepan20003",
+      "https://www.linkedin.com/in/stepan-stepanyan-a6bb5924b/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand" aria-label="Name">Ստեփան Ստեփանյան</div>
+
+      <nav>
+        <a href="#about" data-i18n="nav_about">Իմ մասին</a>
+        <a href="#skills" data-i18n="nav_skills">Հմտություններ</a>
+        <a href="#projects" data-i18n="nav_projects">Նախագծեր</a>
+        <a href="#contact" data-i18n="nav_contact">Կապ</a>
+      </nav>
+
+      <div class="lang" aria-label="Language switch">
+        <button id="btnHy" class="active" type="button">HY</button>
+        <button id="btnEn" type="button">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="tag" data-i18n="tag">🤖 AI & IT Student • 🇦🇲 Հայաստան, Երևան</div>
+
+        <h1>
+          <span data-i18n="h1_1">Բարև, ես</span>
+          <span style="color:var(--accent)" data-i18n="name">Ստեփան Ստեփանյան</span>-ն եմ
+        </h1>
+
+        <p class="sub" data-i18n="subtitle">
+          Ես IT ուսանող եմ, հետաքրքրված վեբ կայքերի ստեղծմամբ և նոր տեխնոլոգիաներով։
+          Նպատակս է զարգանալ ծրագրավորման և Արհեստական բանականության ոլորտներում և ստեղծել օգտակար պրոյեկտներ։
+        </p>
+
+        <div class="btns">
+          <a class="btn primary" href="#contact" data-i18n="btn_contact">Կապվել</a>
+          <a class="btn" href="https://github.com/stepan20003" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/stepan-stepanyan-a6bb5924b/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn" href="mailto:stepanyanstepan00@gmail.com" data-i18n="btn_email">Email</a>
+        </div>
+      </section>
+
+      <div class="grid" id="about">
+        <div class="card">
+          <h2 data-i18n="about_title">Իմ մասին</h2>
+          <p data-i18n="about_text">
+            Ես IT ուսանող եմ Հայաստանում (Երևան)։ Սիրում եմ կառուցել պարզ ու արագ կայքեր, սովորել նոր տեխնոլոգիաներ և
+            կիրառել AI գործիքներ՝ աշխատանքի արագությունն ու որակը բարձրացնելու համար։
+          </p>
+        </div>
+
+        <div class="card" id="skills">
+          <h2 data-i18n="skills_title">Հմտություններ</h2>
+          <ul class="list" id="skillsList">
+            <li><b>C / C++</b> — հիմքերից մինչև միջին մակարդակ, ալգորիթմիկ մտածողություն</li>
+            <li><b>AI tools</b> — prompt engineering, productivity workflows, automation</li>
+            <li><b>Web basics</b> — HTML, CSS, JavaScript (project-based learning)</li>
+            <li><b>Git & GitHub</b> — version control, repositories, deployments</li>
+            <li><b>Soft skills</b> — problem solving, communication, fast learning</li>
+          </ul>
+         
+        </div>
+      </div>
+
+      <section class="section" id="projects">
+        <h3 data-i18n="projects_title">Նախագծեր</h3>
+        <div class="projects">
+          <div class="proj">
+            <b data-i18n="p1_title">Learning Project — Portfolio Website</b>
+            <small data-i18n="p1_text">Այս կայքը՝ որպես անձնական պորտֆոլիո և կոնտակտների էջ (GitHub Pages + SEO)։</small>
+          </div>
+          <div class="proj">
+            <b data-i18n="p2_title">C/C++ Practice — Algorithms</b>
+            <small data-i18n="p2_text">Խնդիրների լուծում՝ տվյալների կառուցվածքներ, հաշվարկներ, օպտիմիզացիա։</small>
+          </div>
+          <div class="proj">
+            <b data-i18n="p3_title">AI Workflow — Prompt & Automation</b>
+            <small data-i18n="p3_text">AI գործիքների կիրառություն՝ արագ կոնտենտ/գրություններ/օգնական ավտոմատացում։</small>
+          </div>
+        </div>
+        
+      </section>
+
+      <section class="section" id="contact">
+        <h3 data-i18n="contact_title">Կապ</h3>
+        <div class="grid contact">
+          <div class="card">
+            <p>📧 Email: <a href="mailto:stepanyanstepan00@gmail.com">stepanyanstepan00@gmail.com</a></p>
+            <p>📍 <span data-i18n="location_label">Քաղաք</span>: <span data-i18n="location_value">Հայաստան, Երևան</span></p>
+            <p>🔗 GitHub: <a href="https://github.com/stepan20003" target="_blank" rel="noreferrer">github.com/stepan20003</a></p>
+            <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/stepan-stepanyan-a6bb5924b/" target="_blank" rel="noreferrer">linkedin.com/in/stepan-stepanyan-a6bb5924b</a></p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        © <span id="y"></span> <span data-i18n="footer_name">Ստեփան Ստեփանյան</span> • <span data-i18n="footer_note">Fast, clean, SEO-friendly.</span>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // year
+    document.getElementById("y").textContent = new Date().getFullYear();
+
+    // i18n
+    const dict = {
+      hy: {
+        nav_about: "Իմ մասին",
+        nav_skills: "Հմտություններ",
+        nav_projects: "Նախագծեր",
+        nav_contact: "Կապ",
+        tag: "🤖 AI & IT Student • 🇦🇲 Հայաստան, Երևան",
+        h1_1: "Բարև, ես",
+        name: "Ստեփան Ստեփանյան",
+        subtitle: "Ես IT ուսանող եմ, հետաքրքրված վեբ կայքերի ստեղծմամբ և նոր տեխնոլոգիաներով։ Նպատակս է զարգանալ ծրագրավորման և Արհեստական բանականության ոլորտներում և ստեղծել օգտակար պրոյեկտներ։",
+        btn_contact: "Կապվել",
+        btn_email: "Email",
+        about_title: "Իմ մասին",
+        about_text: "Ես IT ուսանող եմ Հայաստանում (Երևան)։ Սիրում եմ կառուցել պարզ ու արագ կայքեր, սովորել նոր տեխնոլոգիաներ և կիրառել AI գործիքներ՝ աշխատանքի արագությունն ու որակը բարձրացնելու համար։",
+        skills_title: "Հմտություններ",
+        skills_note: "Եթե ուզես՝ հետո կարող ենք հմտությունները ավելի կոնկրետ դարձնել (օր․ Python, ML basics, Linux, SQL և այլն)՝ ըստ քո իրական փորձի։",
+        projects_title: "Նախագծեր",
+        p1_title: "Learning Project — Portfolio Website",
+        p1_text: "Այս կայքը՝ որպես անձնական պորտֆոլիո և կոնտակտների էջ (GitHub Pages + SEO)։",
+        p2_title: "C/C++ Practice — Algorithms",
+        p2_text: "Խնդիրների լուծում՝ տվյալների կառուցվածքներ, հաշվարկներ, օպտիմիզացիա։",
+        p3_title: "AI Workflow — Prompt & Automation",
+        p3_text: "AI գործիքների կիրառություն՝ արագ կոնտենտ/գրություններ/օգնական ավտոմատացում։",
+        projects_note: "Երբ կունենաս իրական նախագծեր՝ ես կփոխեմ սրանք քո project-ներով և կավելացնեմ live/demo հղումներ։",
+        contact_title: "Կապ",
+        location_label: "Քաղաք",
+        location_value: "Հայաստան, Երևան",
+        footer_name: "Ստեփան Ստեփանյան",
+        footer_note: "Fast, clean, SEO-friendly."
+      },
+      en: {
+        nav_about: "About",
+        nav_skills: "Skills",
+        nav_projects: "Projects",
+        nav_contact: "Contact",
+        tag: "🤖 AI & IT Student • 🇦🇲 Yerevan, Armenia",
+        h1_1: "Hi, I'm",
+        name: "Stepan Stepanyan",
+        subtitle: "I’m an IT student interested in building websites and exploring modern technologies. My goal is to grow in software development and Artificial Intelligence, and create useful projects.",
+        btn_contact: "Contact",
+        btn_email: "Email",
+        about_title: "About",
+        about_text: "I’m an IT student based in Yerevan, Armenia. I enjoy building clean, fast websites and using AI tools to improve productivity and quality.",
+        skills_title: "Skills",
+        skills_note: "If you want, we can refine this list later (e.g., Python, ML basics, Linux, SQL) based on your real experience.",
+        projects_title: "Projects",
+        p1_title: "Learning Project — Portfolio Website",
+        p1_text: "This website as a personal portfolio and contact page (GitHub Pages + SEO).",
+        p2_title: "C/C++ Practice — Algorithms",
+        p2_text: "Problem solving: data structures, computations, optimization practice.",
+        p3_title: "AI Workflow — Prompt & Automation",
+        p3_text: "Using AI tools for faster writing, planning, and simple automation workflows.",
+        projects_note: "Once you have real projects, I’ll replace these with your actual work and add live/demo links.",
+        contact_title: "Contact",
+        location_label: "Location",
+        location_value: "Yerevan, Armenia",
+        footer_name: "Stepan Stepanyan",
+        footer_note: "Fast, clean, SEO-friendly."
+      }
+    };
+
+    function setLang(lang){
+      localStorage.setItem("lang", lang);
+      document.documentElement.lang = (lang === "hy") ? "hy" : "en";
+      const btnHy = document.getElementById("btnHy");
+      const btnEn = document.getElementById("btnEn");
+      btnHy.classList.toggle("active", lang === "hy");
+      btnEn.classList.toggle("active", lang === "en");
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if(dict[lang][key]) el.textContent = dict[lang][key];
+      });
+
+      // Also update the visible brand name in header for EN
+      document.querySelector(".brand").textContent = (lang === "hy") ? "Ստեփան Ստեփանյան" : "Stepan Stepanyan";
+    }
+
+    document.getElementById("btnHy").addEventListener("click", () => setLang("hy"));
+    document.getElementById("btnEn").addEventListener("click", () => setLang("en"));
+
+    setLang(localStorage.getItem("lang") || "hy");
+  </script>
+</body>
+</html>
